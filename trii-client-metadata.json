@@ -5,11 +5,15 @@
   "redirect_uris": [
     "http://localhost:18789/oauth/mcp/callback",
     "http://localhost:18989/oauth/mcp/callback",
-    "http://127.0.0.1:18989/oauth/mcp/callback",
-    "http://192.168.1.37:18989/oauth/mcp/callback"
+    "http://127.0.0.1:18989/oauth/mcp/callback"
   ],
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
   "application_type": "native",
   "token_endpoint_auth_method": "none"
 }
