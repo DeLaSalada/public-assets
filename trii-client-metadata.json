@@ -3,6 +3,7 @@
   "client_name": "OpenClaw trii MCP",
   "client_uri": "https://github.com/DeLaSalada/public-assets",
   "redirect_uris": [
+    "http://localhost:18989/oauth/mcp/callback",
     "http://localhost/oauth/mcp/callback",
     "http://127.0.0.1/oauth/mcp/callback"
   ],
