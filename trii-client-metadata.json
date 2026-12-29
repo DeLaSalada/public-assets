@@ -1,17 +1,12 @@
 {
-  "client_id": "https://raw.githubusercontent.com/DeLaSalada/public-assets/main/trii-client-metadata.json",
+  "client_id": "https://delasalada.github.io/public-assets/trii-client-metadata.json",
   "client_name": "OpenClaw trii MCP",
   "client_uri": "https://github.com/DeLaSalada/public-assets",
   "redirect_uris": [
     "http://localhost:18789/oauth/mcp/callback"
   ],
-  "grant_types": [
-    "authorization_code",
-    "refresh_token"
-  ],
-  "response_types": [
-    "code"
-  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
   "application_type": "native",
   "token_endpoint_auth_method": "none"
 }
